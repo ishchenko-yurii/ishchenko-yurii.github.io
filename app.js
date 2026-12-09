@@ -221,6 +221,7 @@ const GEAR_CATALOG = [
   {
     id: 'ios_app',
     icon: '📲',
+    iconImg: 'app-icon-v103.png',
     badgeStyle: 'cyan',
     primaryUrl: APP_STORE_URL,
     secondaryUrl: null,
@@ -228,25 +229,25 @@ const GEAR_CATALOG = [
     i18n: {
       en: {
         badge: 'Available on the App Store',
-        title: 'EV Savings: Charging Log (iOS App — Free 3-Day Trial)',
-        model: '7-in-1 Offline EV Utility Suite for iPhone & iPad',
-        why: 'Full 7-utility toolkit in your pocket: Live Charge Real-Time Tracker, Dual-Tariff Night Timer, Winter & Highway Range Loss, SOH Degradation Log & Official Battery Health PDF Certificate.',
+        title: 'EV Charging Cost Calculator (iOS — Free Calc & $9.99 Lifetime)',
+        model: 'Car & Home Charge Log vs Gas — 100% Offline iOS Utility',
+        why: 'All 5 EV calculators + first 3 Charge Logbook entries free with zero sign-up barriers. Unlock unlimited logs, Battery SOH % PDF Certificates & multi-EV garage with $9.99 Lifetime Pro.',
         primaryCtaText: 'Download on the App Store (Free) ',
         secondaryCtaText: null,
       },
       uk: {
         badge: 'Доступно в Apple App Store',
-        title: 'EV Savings: Charging Log (iOS-додаток — Free 3-Day Trial)',
-        model: '7-в-1 офлайн-утиліта для водіїв електромобілів на iPhone та iPad',
-        why: 'Повний пакет із 7 інструментів у кишені: Live-трекер зарядки в реальному часі, таймер нічного тарифу, калькулятор зимової втрати запасу ходу, журнал деградації SOH % та експорт PDF-сертифіката батареї.',
+        title: 'EV Charging Cost Calculator для iOS (Безкоштовно + $9.99 Lifetime)',
+        model: 'Car & Home Charge Log vs Gas — офлайн-утиліта для iPhone та iPad',
+        why: 'Усі 5 EV-калькуляторів та перші 3 записи журналу зарядок безкоштовно без реєстрації. Необмежений журнал, SOH % PDF-сертифікати та мульти-EV гараж — разовий Lifetime Pro ($9.99).',
         primaryCtaText: 'Завантажити в App Store (Безкоштовно) ',
         secondaryCtaText: null,
       },
       de: {
         badge: 'Im Apple App Store erhältlich',
-        title: 'EV Savings: Charging Log (iOS-App — Free 3-Day Trial)',
-        model: '7-in-1 Offline-EV-Toolkit für iPhone & iPad',
-        why: 'Alle 7 EV-Rechner in der Tasche: Echtzeit-Lade-Tracker, Nachttarif-Timer, Winter- & Autobahn-Reichweitenverlust, SOH-Degradations-Logbuch & offizielles Batterie-PDF-Zertifikat.',
+        title: 'EV Charging Cost Calculator für iOS (Kostenlos + $9.99 Lifetime)',
+        model: 'E-Auto Ladekosten Rechner — 100% Offline für iPhone & iPad',
+        why: 'Alle 5 EV-Rechner + die ersten 3 Ladebuch-Einträge kostenlos ohne Anmeldung. Unbegrenztes Logbuch, SOH-%-PDF-Zertifikate & Multi-EV-Garage dauerhaft per $9.99 Lifetime Pro.',
         primaryCtaText: 'Im App Store laden (Kostenlos) ',
         secondaryCtaText: null,
       },
@@ -430,8 +431,8 @@ const LOCALES = {
       navFaq: 'FAQ',
       navApp: ' iOS App',
       topEyebrow: ' Official Companion iOS Utility',
-      calloutTitle: 'EV Savings: Charging Log for iOS',
-      calloutSub: '7-in-1 Offline EV Utility: Real-Time Live Charge Tracker, Dual-Tariff Night Timer, Winter Range Loss & SOH Battery PDF Certificates.',
+      calloutTitle: 'EV Charging Cost Calculator for iOS',
+      calloutSub: 'Car & Home Charge Log vs Gas: All 5 EV calculators + 3 Charge Logbook entries free with zero sign-up barriers, plus $9.99 Lifetime Pro for SOH PDF Certificates & multi-EV garage.',
       badgeOffline: '🔒 100% Offline-First',
       badgeNoAcc: '🚫 No Account Required',
       badgeDrivers: '⚡ Built for US & EU EV Drivers',
@@ -466,7 +467,7 @@ const LOCALES = {
       btnCopy: '📋 Copy My EV Savings Summary (for Reddit / Threads)',
       btnCopied: '✅ Copied! Ready to paste on Reddit / Threads',
       bottomEyebrow: '📲 Want Real-Time Live Tracking & SOH Battery Logs?',
-      btnDownloadBottom: ' Get EV Savings on iOS',
+      btnDownloadBottom: ' Get EV Cost Calc on iOS',
       gearHeaderTitle: '⚡ Tested EV & Driver Gear Hub',
       gearHeaderSub: 'Hardware tested for home Level 2 charging, SOH OBD2 telemetry, NACS Supercharging, 100W+ 12V laptop power, winter 12V jump-starting, and 4K STARVIS 2 dashcams.',
       gearHighlightBanner: '🎯 Recommended for Your Setup',
@@ -489,7 +490,7 @@ const LOCALES = {
         },
         {
           q: 'How to check EV battery State of Health (SOH)?',
-          a: 'Pair a low-power Bluetooth 5.0 BLE OBD2 scanner (such as the <strong>OBDLink CX</strong> or <strong>Veepeak OBDCheck BLE+</strong>) with your phone, and log your pack\'s SOH % and full-charge range in the <strong>EV Savings: Charging Log</strong> iOS app to export a PDF Battery Health Certificate.',
+          a: 'Pair a low-power Bluetooth 5.0 BLE OBD2 scanner (such as the <strong>OBDLink CX</strong> or <strong>Veepeak OBDCheck BLE+</strong>) with your phone, and log your pack\'s SOH % and full-charge range in the <strong>EV Charging Cost Calculator</strong> iOS app to export a PDF Battery Health Certificate.',
         },
       ],
     },
@@ -550,8 +551,8 @@ const LOCALES = {
       navFaq: 'Часті питання',
       navApp: ' iOS Додаток',
       topEyebrow: ' Офіційний iOS-додаток екосистеми',
-      calloutTitle: 'EV Savings: Charging Log для iOS',
-      calloutSub: '7-в-1 офлайн-утиліта для EV: Live-трекер зарядки в реальному часі, таймер нічного тарифу, зимовий запас ходу та PDF-сертифікат здоров’я батареї (SOH %).',
+      calloutTitle: 'EV Charging Cost Calculator для iOS',
+      calloutSub: 'Car & Home Charge Log vs Gas: усі 5 EV-калькуляторів та перші 3 записи журналу безкоштовно без бар’єрів, плюс разовий $9.99 Lifetime Pro для SOH PDF-сертифікатів і мульти-EV гаража.',
       badgeOffline: '🔒 100% Офлайн-архітектура',
       badgeNoAcc: '🚫 Без реєстрації та акаунтів',
       badgeDrivers: '⚡ Створено для водіїв США, ЄС та України',
@@ -586,7 +587,7 @@ const LOCALES = {
       btnCopy: '📋 Скопіювати мій розрахунок економії (для соцмереж / чатів)',
       btnCopied: '✅ Скопійовано! Готово до вставки у Threads / Telegram / Reddit',
       bottomEyebrow: '📲 Потрібен Live-трекер зарядки та журнал деградації SOH?',
-      btnDownloadBottom: ' Завантажити EV Savings на iOS',
+      btnDownloadBottom: ' Завантажити EV Cost Calc на iOS',
       gearHeaderTitle: '⚡ Перевірене обладнання для EV та водіїв (Gear Hub)',
       gearHeaderSub: 'Зарядні станції Level 2, OBD2-сканери SOH %, NACS-адаптери, 100W+ автозарядки для ноутбука, зимові бустери 12V та 4K STARVIS 2 відеореєстратори.',
       gearHighlightBanner: '🎯 Рекомендовано для вашої конфігурації',
@@ -609,7 +610,7 @@ const LOCALES = {
         },
         {
           q: 'Як перевірити реальний стан здоров’я батареї (SOH %)?',
-          a: 'Підключіть Bluetooth 5.0 BLE OBD2-сканер (наприклад, <strong>OBDLink CX</strong> або <strong>Veepeak OBDCheck BLE+</strong>) та ведіть журнал запасу ходу і SOH % у iOS-додатку <strong>EV Savings: Charging Log</strong> із можливістю генерації офіційного PDF-сертифіката батареї для купівлі чи продажу авто.',
+          a: 'Підключіть Bluetooth 5.0 BLE OBD2-сканер (наприклад, <strong>OBDLink CX</strong> або <strong>Veepeak OBDCheck BLE+</strong>) та ведіть журнал запасу ходу і SOH % у iOS-додатку <strong>EV Charging Cost Calculator</strong> із можливістю генерації офіційного PDF-сертифіката батареї для купівлі чи продажу авто.',
         },
       ],
     },
@@ -671,8 +672,8 @@ const LOCALES = {
       navFaq: 'FAQ',
       navApp: ' iOS App',
       topEyebrow: ' Offizielle iOS Companion-App',
-      calloutTitle: 'EV Savings: Charging Log für iOS',
-      calloutSub: '7-in-1 Offline-EV-App: Echtzeit-Lade-Tracker, Nachttarif-Timer, Winter-Reichweitenrechner & SOH-Batterie-PDF-Zertifikate.',
+      calloutTitle: 'EV Charging Cost Calculator für iOS',
+      calloutSub: 'E-Auto Ladekosten Rechner: Alle 5 EV-Rechner + 3 Ladebuch-Einträge kostenlos ohne Anmeldung sowie $9.99 Lifetime Pro für SOH-PDF-Zertifikate & Multi-EV-Garage.',
       badgeOffline: '🔒 100% Offline-First',
       badgeNoAcc: '🚫 Kein Konto erforderlich',
       badgeDrivers: '⚡ Für E-Auto-Fahrer in DE, AT, CH & US',
@@ -707,7 +708,7 @@ const LOCALES = {
       btnCopy: '📋 Meine EV-Ersparnis kopieren (für Reddit / Threads / Foren)',
       btnCopied: '✅ Kopiert! Bereit zum Einfügen auf Reddit / Threads',
       bottomEyebrow: '📲 Echtzeit-Lade-Tracker & SOH-Batterie-Logbuch gesucht?',
-      btnDownloadBottom: ' EV Savings für iOS laden',
+      btnDownloadBottom: ' EV Cost Calc für iOS laden',
       gearHeaderTitle: '⚡ Geprüftes EV- & Fahrer-Zubehör (Gear Hub)',
       gearHeaderSub: 'Geprüfte Hardware für Level-2-Heimladen, SOH-OBD2-Diagnose, NACS-Adapter, 100W+ Kfz-Ladegeräte für Laptops, Winter-12V-Starthilfen & 4K-STARVIS-2-Dashcams.',
       gearHighlightBanner: '🎯 Empfohlen für Ihr Setup',
@@ -730,7 +731,7 @@ const LOCALES = {
         },
         {
           q: 'Wie prüfe ich den Batterie-Gesundheitszustand (State of Health / SOH %)?',
-          a: 'Verbinden Sie einen stromsparenden Bluetooth-5.0-BLE-OBD2-Scanner (z. B. <strong>OBDLink CX</strong> oder <strong>Veepeak OBDCheck BLE+</strong>) mit Ihrem iPhone und protokollieren Sie SOH % sowie Reichweite in der iOS-App <strong>EV Savings: Charging Log</strong> inkl. Export eines offiziellen Batterie-PDF-Zertifikats.',
+          a: 'Verbinden Sie einen stromsparenden Bluetooth-5.0-BLE-OBD2-Scanner (z. B. <strong>OBDLink CX</strong> oder <strong>Veepeak OBDCheck BLE+</strong>) mit Ihrem iPhone und protokollieren Sie SOH % sowie Reichweite in der iOS-App <strong>EV Charging Cost Calculator</strong> inkl. Export eines offiziellen Batterie-PDF-Zertifikats.',
         },
       ],
     },
@@ -1317,7 +1318,7 @@ function recalculateAll() {
       `Та ще ${dcSavStr}/рік економії порівняно з публічними DC-станціями (${moHomeStr}/міс вдома проти ${moGasStr}/міс на пальне)`
     );
     state.lastSummaryText =
-      `⚡ Моя математика зарядки EV: Додавання ${Math.round(packEnergyKwh)} кВт·год (${state.currentSoc}%→${state.targetSoc}%) коштує лише ${formatMoney(sessionHomeCost)} вдома (${formatMoney(state.homeRate)}/кВт·год) проти ${formatMoney(sessionDcCost)} на DC Fast та ${formatMoney(sessionGasCost)} (${activeFuel.cardLabel}). Річна економія вдома: ${annualStr}/рік! Розраховано в EV Savings: ${SITE_URL}/?lang=uk`;
+      `⚡ Моя математика зарядки EV: Додавання ${Math.round(packEnergyKwh)} кВт·год (${state.currentSoc}%→${state.targetSoc}%) коштує лише ${formatMoney(sessionHomeCost)} вдома (${formatMoney(state.homeRate)}/кВт·год) проти ${formatMoney(sessionDcCost)} на DC Fast та ${formatMoney(sessionGasCost)} (${activeFuel.cardLabel}). Річна економія вдома: ${annualStr}/рік! Розраховано в EV Charging Cost Calculator: ${SITE_URL}/?lang=uk`;
   } else if (state.lang === 'de') {
     setHtml(
       'savings-headline',
@@ -1328,7 +1329,7 @@ function recalculateAll() {
       `Plus ${dcSavStr}/Jahr Ersparnis zu Hause gegenüber öffentlichen DC-Schnellladern (${moHomeStr}/Monat Strom vs. ${moGasStr}/Monat ${activeFuel.vsLabel})`
     );
     state.lastSummaryText =
-      `⚡ Meine E-Auto-Laderechnung: ${Math.round(packEnergyKwh)} kWh nachladen (${state.currentSoc}%→${state.targetSoc}%) kostet zu Hause nur ${formatMoney(sessionHomeCost)} (${formatMoney(state.homeRate)}/kWh) vs. ${formatMoney(sessionDcCost)} am DC-Schnelllader vs. ${formatMoney(sessionGasCost)} (${activeFuel.vsLabel}). Jährliche Ersparnis: ${annualStr}/Jahr! Berechnet mit EV Savings: ${SITE_URL}/?lang=de`;
+      `⚡ Meine E-Auto-Laderechnung: ${Math.round(packEnergyKwh)} kWh nachladen (${state.currentSoc}%→${state.targetSoc}%) kostet zu Hause nur ${formatMoney(sessionHomeCost)} (${formatMoney(state.homeRate)}/kWh) vs. ${formatMoney(sessionDcCost)} am DC-Schnelllader vs. ${formatMoney(sessionGasCost)} (${activeFuel.vsLabel}). Jährliche Ersparnis: ${annualStr}/Jahr! Berechnet mit EV Charging Cost Calculator: ${SITE_URL}/?lang=de`;
   } else {
     setHtml(
       'savings-headline',
@@ -1339,7 +1340,7 @@ function recalculateAll() {
       `Plus you save ${dcSavStr}/yr charging at home vs. public DC Fast stations (${moHomeStr}/mo home vs. ${moGasStr}/mo ${activeFuel.vsLabel})`
     );
     state.lastSummaryText =
-      `⚡ My EV Charging Math: Adding ${Math.round(packEnergyKwh)} kWh (${state.currentSoc}%→${state.targetSoc}%) costs just ${formatMoney(sessionHomeCost)} at home (${formatMoney(state.homeRate)}/kWh) vs ${formatMoney(sessionDcCost)} at DC Fast vs ${formatMoney(sessionGasCost)} on ${activeFuel.vsLabel}. Annual home charging savings: ${annualStr}/yr! Calculated via EV Savings: ${SITE_URL}`;
+      `⚡ My EV Charging Math: Adding ${Math.round(packEnergyKwh)} kWh (${state.currentSoc}%→${state.targetSoc}%) costs just ${formatMoney(sessionHomeCost)} at home (${formatMoney(state.homeRate)}/kWh) vs ${formatMoney(sessionDcCost)} at DC Fast vs ${formatMoney(sessionGasCost)} on ${activeFuel.vsLabel}. Annual home charging savings: ${annualStr}/yr! Calculated via EV Charging Cost Calculator: ${SITE_URL}`;
   }
 
   // Update Dynamic Contextual Affiliate Trigger
@@ -1429,7 +1430,7 @@ function updateContextualTrigger(chargingHours, l2ComparisonHours) {
 
     if (lang === 'uk') {
       titleEl.textContent = '🔋 Скільки реальної ємності вже втратила ваша батарея?';
-      descEl.textContent = 'Підключіть Bluetooth BLE OBD2-сканер до iOS-додатка EV Savings, щоб вести журнал реального стану здоров’я батареї (SOH %) та експортувати верифікований PDF-сертифікат.';
+      descEl.textContent = 'Підключіть Bluetooth BLE OBD2-сканер до iOS-додатка EV Charging Cost Calculator, щоб вести журнал реального стану здоров’я батареї (SOH %) та експортувати верифікований PDF-сертифікат.';
       ctaEl.textContent = 'Переглянути сумісні OBD2-сканери ↓';
       if (directAmazonEl) {
         directAmazonEl.href = GEAR_CATALOG[1].primaryUrl;
@@ -1437,7 +1438,7 @@ function updateContextualTrigger(chargingHours, l2ComparisonHours) {
       }
     } else if (lang === 'de') {
       titleEl.textContent = '🔋 Wie viel Kapazität hat Ihre Batterie wirklich verloren?';
-      descEl.textContent = 'Koppeln Sie einen Bluetooth-BLE-OBD2-Scanner mit der EV Savings iOS-App, um Ihren echten State of Health (SOH %) zu protokollieren und ein offizielles Batterie-PDF-Zertifikat zu exportieren.';
+      descEl.textContent = 'Koppeln Sie einen Bluetooth-BLE-OBD2-Scanner mit der EV Charging Cost Calculator iOS-App, um Ihren echten State of Health (SOH %) zu protokollieren und ein offizielles Batterie-PDF-Zertifikat zu exportieren.';
       ctaEl.textContent = 'Kompatible OBD2-Scanner ansehen ↓';
       if (directAmazonEl) {
         directAmazonEl.href = GEAR_CATALOG[1].primaryUrl;
@@ -1445,7 +1446,7 @@ function updateContextualTrigger(chargingHours, l2ComparisonHours) {
       }
     } else {
       titleEl.textContent = '🔋 How much capacity has your battery actually lost?';
-      descEl.textContent = 'Pair a Bluetooth BLE OBD2 scanner with the EV Savings iOS app to log your real State of Health (SOH %) and export a verified Battery Health PDF Certificate.';
+      descEl.textContent = 'Pair a Bluetooth BLE OBD2 scanner with the EV Charging Cost Calculator iOS app to log your real State of Health (SOH %) and export a verified Battery Health PDF Certificate.';
       ctaEl.textContent = 'See Compatible OBD2 Scanners ↓';
       if (directAmazonEl) {
         directAmazonEl.href = GEAR_CATALOG[1].primaryUrl;
@@ -1477,13 +1478,16 @@ function renderGearCatalog() {
         : '';
 
     const primaryBtnClass = item.isAffiliate ? 'gear-btn' : 'gear-btn appstore';
+    const iconHtml = item.iconImg
+      ? `<img src="${item.iconImg}" alt="${t.title}" width="36" height="36" style="border-radius: 9px; border: 1px solid rgba(0, 216, 246, 0.35); flex-shrink: 0;">`
+      : `<span class="gear-category-icon" aria-hidden="true">${item.icon}</span>`;
 
     return `
       <article class="gear-card" id="gear-card-${item.id}" data-gear-id="${item.id}">
         <div>
           <div class="gear-highlight-banner">${highlightBannerText}</div>
           <div class="gear-badge-row">
-            <span class="gear-category-icon" aria-hidden="true">${item.icon}</span>
+            ${iconHtml}
             <span class="gear-badge ${item.badgeStyle === 'cyan' ? 'cyan' : ''}">${t.badge}</span>
           </div>
           <h3 class="gear-title">${t.title}</h3>
@@ -1544,15 +1548,15 @@ function renderSharedTeaserBanner(ev100, ice100, cur, lang) {
 
   if (lang === 'uk') {
     titleText = `⚡ Порівняння від друга: Електромобіль витрачає ${ev100} ${currencyStr} / 100 км проти ${ice100} ${currencyStr} на пальному!`;
-    subText = 'Розрахуйте своє авто нижче або відкрийте 3-річну окупність, нічний таймер та журнал SOH у безкоштовному додатку EV Savings.';
+    subText = 'Розрахуйте своє авто нижче або відкрийте 3-річну окупність, нічний таймер та журнал SOH у безкоштовному додатку EV Charging Cost Calculator.';
     ctaText = ' Завантажити в App Store';
   } else if (lang === 'de') {
     titleText = `⚡ E-Auto-Vergleich von Freunden: ${ev100} ${currencyStr} / 100 km vs. ${ice100} ${currencyStr} für Kraftstoff!`;
-    subText = 'Berechnen Sie Ihr Fahrzeug unten oder nutzen Sie den 3-Jahres-ROI, Nachttarif-Timer & SOH-Log in der kostenlosen EV Savings App.';
+    subText = 'Berechnen Sie Ihr Fahrzeug unten oder nutzen Sie den 3-Jahres-ROI, Nachttarif-Timer & SOH-Log in der kostenlosen EV Charging Cost Calculator App.';
     ctaText = ' Im App Store laden';
   } else {
     titleText = `⚡ Friend's comparison: EV costs ${ev100} ${currencyStr} / 100 km vs ${ice100} ${currencyStr} on fuel!`;
-    subText = 'Calculate your car below, or unlock 3-Year ROI, Night Tariff Timer & SOH Log in the free EV Savings app.';
+    subText = 'Calculate your car below, or unlock 3-Year ROI, Night Tariff Timer & SOH Log in the free EV Charging Cost Calculator app.';
     ctaText = ' Download on App Store';
   }
 

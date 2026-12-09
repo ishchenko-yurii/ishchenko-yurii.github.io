@@ -7,10 +7,12 @@
   <!-- Mandatory Apple iOS Smart App Banner -->
   <meta name="apple-itunes-app" content="app-id=6811996427, app-argument=https://ishchenko-yurii.github.io">
 
-  <title>EV Charging Time &amp; Cost Savings Calculator | EV Savings &amp; Gear Hub</title>
+  <title>EV Charging Cost Calculator | Free Web Calc &amp; Tested EV Gear Hub</title>
   <meta name="description" content="Free interactive EV charging time and cost calculator (EN / UA / DE). Compare Home Level 1/Level 2 vs Public DC Fast Charging vs Gas savings, and explore tested EV chargers, BLE OBD2 SOH scanners, NACS adapters, 167.5W 12V laptop car chargers, 12V jump starters, and 4K STARVIS 2 dashcams.">
-  <meta name="keywords" content="ev charging calculator, ev charging cost vs gas, level 1 vs level 2 charging time, ev battery state of health soh, nacs to ccs adapter, obd2 ble scanner ev, 167.5W 12V laptop car charger, 12V EV jump starter, 4K STARVIS 2 dashcam, калькулятор зарядки електромобіля, e-auto ladezeit rechner">
+  <meta name="keywords" content="ev charging cost calculator, ev cost calc, ev charging calculator, ev charging cost vs gas, level 1 vs level 2 charging time, ev battery state of health soh, nacs to ccs adapter, obd2 ble scanner ev, 167.5W 12V laptop car charger, 12V EV jump starter, 4K STARVIS 2 dashcam, калькулятор зарядки електромобіля, e-auto ladezeit rechner">
   <meta name="author" content="Yurii Ishchenko">
+  <link rel="icon" type="image/png" href="app-icon-v103.png">
+  <link rel="apple-touch-icon" href="app-icon-v103.png">
   <link rel="canonical" href="https://ishchenko-yurii.github.io/">
   <link rel="alternate" hreflang="en" href="https://ishchenko-yurii.github.io/">
   <link rel="alternate" hreflang="uk" href="https://ishchenko-yurii.github.io/?lang=uk">
@@ -22,12 +24,12 @@
   <meta property="og:url" content="https://ishchenko-yurii.github.io/">
   <meta property="og:title" content="EV Charging Time &amp; Cost Savings Calculator — Home vs. DC Fast vs. Gas">
   <meta property="og:description" content="100% free, ad-free client-side EV charging math: calculate exact kWh, wall efficiency losses, charging hours, and annual home charging ROI vs. gas.">
-  <meta property="og:site_name" content="EV Savings: Charging Log">
+  <meta property="og:site_name" content="EV Charging Cost Calculator">
   <meta property="og:image" content="https://ishchenko-yurii.github.io/app_store_screenshots/appstore_6.7_slide_1.png">
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="EV Charging Time &amp; Cost Savings Calculator | EV Savings">
+  <meta name="twitter:title" content="EV Charging Cost Calculator — Time, Cost &amp; Gas Savings">
   <meta name="twitter:description" content="Calculate exact Level 1, Level 2 &amp; DC Fast charging times, wall kWh losses, and annual EV vs. gas savings in real time.">
   <meta name="twitter:image" content="https://ishchenko-yurii.github.io/app_store_screenshots/appstore_6.7_slide_1.png">
 
@@ -48,7 +50,7 @@
     "@graph": [
       {
         "@type": "WebApplication",
-        "name": "EV Savings Interactive Charging Time & Cost Calculator",
+        "name": "EV Charging Cost Calculator — Interactive Web Hub",
         "url": "https://ishchenko-yurii.github.io/",
         "inLanguage": ["en", "uk", "de"],
         "applicationCategory": "UtilitiesApplication",
@@ -67,7 +69,7 @@
       },
       {
         "@type": "SoftwareApplication",
-        "name": "EV Savings: Charging Log",
+        "name": "EV Charging Cost Calculator",
         "operatingSystem": "iOS",
         "applicationCategory": "UtilitiesApplication",
         "downloadUrl": "https://apps.apple.com/us/app/ev-savings-charging-log/id6811996427",
@@ -77,7 +79,7 @@
           "price": "0.00",
           "priceCurrency": "USD"
         },
-        "description": "7-in-1 Offline EV Utility Suite for iOS: Real-Time Live Charge Tracker, Dual-Tariff Night Timer, Winter & Highway Range Loss Estimator, and SOH Battery Health Logbook with PDF Certificate export."
+        "description": "Free offline-first iOS EV utility (Car & Home Charge Log vs Gas): instant access to all 5 calculators, 3 free Charging Logbook entries, Dual-Tariff Night Timer, Winter Range Loss, and SOH Battery PDF Certificates ($9.99 Lifetime Pro option)."
       },
       {
         "@type": "FAQPage",
@@ -111,7 +113,7 @@
             "name": "How to check EV battery State of Health (SOH)?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can track EV battery State of Health (SOH %) by pairing a Bluetooth Low Energy (BLE) OBD2 scanner (such as the OBDLink CX or Veepeak OBDCheck BLE+) with your smartphone, or by logging your 100% full-charge dash range and odometer mileage inside the EV Savings: Charging Log iOS app to generate a verifiable Battery Health PDF Certificate."
+              "text": "You can track EV battery State of Health (SOH %) by pairing a Bluetooth Low Energy (BLE) OBD2 scanner (such as the OBDLink CX or Veepeak OBDCheck BLE+) with your smartphone, or by logging your 100% full-charge dash range and odometer mileage inside the EV Charging Cost Calculator iOS app to generate a verifiable Battery Health PDF Certificate."
             }
           }
         ]
@@ -126,8 +128,8 @@
   <nav class="topbar" aria-label="Main Navigation">
     <div class="container topbar-inner">
       <a href="#calculator" class="brand-logo">
-        <span class="brand-bolt" aria-hidden="true">⚡</span>
-        <span>EV Savings</span>
+        <img src="app-icon-v103.png" alt="EV Charging Cost Calculator" width="28" height="28" style="border-radius: 7px; vertical-align: middle;">
+        <span>EV Charging Cost Calculator</span>
         <span class="brand-tag">Web Calc + Gear Hub</span>
       </a>
       <div class="nav-links">
@@ -156,10 +158,15 @@
       <!-- App Store Callout Banner (Header) -->
       <div class="app-callout-banner">
         <div class="app-callout-content">
-          <div class="app-callout-eyebrow" id="top-eyebrow"> Official Companion iOS Utility</div>
-          <h2 class="app-callout-title" id="top-callout-title">EV Savings: Charging Log for iOS</h2>
+          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 6px;">
+            <img src="app-icon-v103.png" alt="EV Charging Cost Calculator App Icon" width="52" height="52" style="border-radius: 12px; border: 1px solid rgba(0, 216, 246, 0.35); flex-shrink: 0;">
+            <div>
+              <div class="app-callout-eyebrow" id="top-eyebrow"> Official Companion iOS Utility</div>
+              <h2 class="app-callout-title" id="top-callout-title" style="margin: 0;">EV Charging Cost Calculator for iOS</h2>
+            </div>
+          </div>
           <p class="app-callout-sub" id="top-callout-sub">
-            <em>7-in-1 Offline EV Utility: Real-Time Live Charge Tracker, Dual-Tariff Night Timer, Winter Range Loss &amp; SOH Battery PDF Certificates.</em>
+            <em>Car &amp; Home Charge Log vs Gas: All 5 EV calculators + 3 Charge Logbook entries free with zero sign-up barriers, plus $9.99 Lifetime Pro for SOH PDF Certificates &amp; multi-EV garage.</em>
           </p>
           <div class="trust-badges">
             <span class="trust-badge" id="top-badge-1">🔒 100% Offline-First</span>
@@ -459,7 +466,7 @@
             🔋 How much capacity has your battery actually lost?
           </h3>
           <p class="pain-trigger-desc" id="pain-trigger-desc">
-            Pair a Bluetooth BLE OBD2 scanner with the EV Savings iOS app to log your real State of Health (SOH %) and export a verified Battery Health PDF Certificate.
+            Pair a Bluetooth BLE OBD2 scanner with the EV Charging Cost Calculator iOS app to log your real State of Health (SOH %) and export a verified Battery Health PDF Certificate.
           </p>
           <div class="pain-trigger-actions">
             <a href="#gear" class="pain-trigger-cta" id="pain-trigger-cta" data-highlight-target="obd2">
@@ -478,10 +485,15 @@
     <!-- Second App Store Callout Under Calculator Results -->
     <div class="app-callout-banner" style="margin-top: 24px;">
       <div class="app-callout-content">
-        <div class="app-callout-eyebrow" id="bottom-eyebrow">📲 Want Real-Time Live Tracking &amp; SOH Battery Logs?</div>
-        <h2 class="app-callout-title" id="bottom-callout-title">EV Savings: Charging Log for iOS</h2>
+        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 6px;">
+          <img src="app-icon-v103.png" alt="EV Charging Cost Calculator App Icon" width="52" height="52" style="border-radius: 12px; border: 1px solid rgba(0, 216, 246, 0.35); flex-shrink: 0;">
+          <div>
+            <div class="app-callout-eyebrow" id="bottom-eyebrow">📲 Want Real-Time Live Tracking &amp; SOH Battery Logs?</div>
+            <h2 class="app-callout-title" id="bottom-callout-title" style="margin: 0;">EV Charging Cost Calculator for iOS</h2>
+          </div>
+        </div>
         <p class="app-callout-sub" id="bottom-callout-sub">
-          <em>7-in-1 Offline EV Utility: Real-Time Live Charge Tracker, Dual-Tariff Night Timer, Winter Range Loss &amp; SOH Battery PDF Certificates.</em>
+          <em>Car &amp; Home Charge Log vs Gas: All 5 EV calculators + 3 Charge Logbook entries free with zero sign-up barriers, plus $9.99 Lifetime Pro for SOH PDF Certificates &amp; multi-EV garage.</em>
         </p>
         <div class="trust-badges">
           <span class="trust-badge" id="bottom-badge-1">🔒 100% Offline-First</span>
@@ -491,7 +503,7 @@
       </div>
       <div>
         <a href="https://apps.apple.com/us/app/ev-savings-charging-log/id6811996427" target="_blank" rel="noopener noreferrer" class="appstore-btn">
-          <span id="bottom-download-btn"> Get EV Savings on iOS</span>
+          <span id="bottom-download-btn"> Get EV Cost Calc on iOS</span>
         </a>
       </div>
     </div>
@@ -541,7 +553,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-links">
-        <a href="https://apps.apple.com/us/app/ev-savings-charging-log/id6811996427" target="_blank" rel="noopener noreferrer"> EV Savings on App Store</a>
+        <a href="https://apps.apple.com/us/app/ev-savings-charging-log/id6811996427" target="_blank" rel="noopener noreferrer"> EV Charging Cost Calculator on App Store</a>
         <a href="#calculator">⚡ Web Calculator</a>
         <a href="#gear">🔌 Recommended EV Gear</a>
         <a href="privacy-policy.html">📄 Privacy Policy</a>
