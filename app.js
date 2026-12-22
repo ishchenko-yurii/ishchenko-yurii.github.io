@@ -430,6 +430,28 @@ const LOCALES = {
       navGear: 'Recommended Gear',
       navFaq: 'FAQ',
       navApp: ' iOS App',
+      promoLifetimePill: '💎 Lifetime $9.99 — No Subscription',
+      promoLifetimeText: 'All 5 iOS EV calculators + 3 Logbook entries FREE • Optional one-time Pro',
+      promoLifetimeCta: ' Free iOS App ↗',
+      btnWinterPreset: '❄️ 20°F Winter Preset',
+      btnWinterPresetActive: '❄️ 20°F Winter Active',
+      badgeLifetime: '💎 Lifetime $9.99 — No Subscription',
+      winterEyebrow: '❄️ Cold-Snap Mode Active • 20°F (-7°C)',
+      winterTitle: 'Winter EV Efficiency (2.6 mi/kWh) & 15% → 85% Charging Session',
+      winterReset: '↺ Reset to Default',
+      winterDesc: 'Sub-freezing temps cut EV range ~25–30% (HVAC heat + cold battery resistance) and trigger unexpected 12V accessory battery lockouts. Two tested fixes matter most in winter:',
+      winterNocoTitle: '🪫 NOCO Boost Plus GB40 (1000A)',
+      winterNocoSub: 'Spark-proof 12V rescue when frost kills your auxiliary battery — even at 80% main pack.',
+      winterNocoCta: 'View NOCO Boost GB40 on Amazon ↗',
+      winterL2Title: '🔌 Lectron Level 2 (240V, 32A/40A)',
+      winterL2Sub: '6–8x faster overnight charging & cabin preheating from the wall without draining battery range.',
+      winterL2Cta: 'Check Lectron L2 on Amazon ↗',
+      winterScrollGear: 'Compare both in Tested EV Gear Hub ↓',
+      winterDisclosure: 'Affiliate Disclosure: As an Amazon Associate I earn from qualifying purchases.',
+      winterTriggerTitle: '❄️ Winter 20°F (-7°C) Cold-Snap Readiness Check',
+      winterTriggerDesc: 'Cold slows charging and kills 12V accessory batteries overnight. Keep a NOCO Boost GB40 in the frunk and precondition on a 240V Lectron Level 2 charger.',
+      winterTriggerCta: 'Highlight NOCO GB40 & Lectron L2 ↓',
+      winterTriggerDirect: 'View NOCO Boost GB40 on Amazon ↗',
       topEyebrow: ' Official Companion iOS Utility',
       calloutTitle: 'EV Charging Cost Calculator for iOS',
       calloutSub: 'Car & Home Charge Log vs Gas: All 5 EV calculators + 3 Charge Logbook entries free with zero sign-up barriers, plus $9.99 Lifetime Pro for SOH PDF Certificates & multi-EV garage.',
@@ -550,6 +572,28 @@ const LOCALES = {
       navGear: 'Обладнання',
       navFaq: 'Часті питання',
       navApp: ' iOS Додаток',
+      promoLifetimePill: '💎 Lifetime $9.99 — Без підписки',
+      promoLifetimeText: 'Усі 5 EV-калькуляторів + 3 записи журналу БЕЗКОШТОВНО • Разовий Pro',
+      promoLifetimeCta: ' Безкоштовний iOS ↗',
+      btnWinterPreset: '❄️ Зимовий пресет (-7°C)',
+      btnWinterPresetActive: '❄️ Зимовий -7°C активний',
+      badgeLifetime: '💎 Lifetime $9.99 — Без підписки',
+      winterEyebrow: '❄️ Активовано зимовий режим • 20°F (-7°C)',
+      winterTitle: 'Зимова витрата EV (24.0 кВт·год/100 км) та сесія 15% → 85%',
+      winterReset: '↺ Скинути пресет',
+      winterDesc: 'Мороз -7°C знижує запас ходу EV на ~25–30% (обігрів салону + внутрішній опір батареї) і може розрядити малу 12V АКБ. Два найважливіші фікси на зиму:',
+      winterNocoTitle: '🪫 NOCO Boost Plus GB40 (1000A)',
+      winterNocoSub: 'Компактний 12V бустер із захистом від іскри, коли мороз блокує авто навіть при 80% основної батареї.',
+      winterNocoCta: 'Відкрити NOCO Boost GB40 на Amazon ↗',
+      winterL2Title: '🔌 Lectron Level 2 (240V, 32A/40A)',
+      winterL2Sub: 'У 6–8 разів швидша нічна зарядка та передстартовий прогрів від розетки без втрати запасу ходу.',
+      winterL2Cta: 'Перевірити Lectron L2 на Amazon ↗',
+      winterScrollGear: 'Порівняти обидва товари у Gear Hub ↓',
+      winterDisclosure: 'Affiliate Disclosure: As an Amazon Associate I earn from qualifying purchases.',
+      winterTriggerTitle: '❄️ Перевірка готовності EV до морозу -7°C (20°F)',
+      winterTriggerDesc: 'Холод збільшує витрати та саджає 12V АКБ уночі. Тримайте NOCO Boost GB40 у багажнику та заряджайте й прогрівайте авто від Lectron Level 2.',
+      winterTriggerCta: 'Показати NOCO GB40 та Lectron L2 ↓',
+      winterTriggerDirect: 'NOCO Boost GB40 на Amazon ↗',
       topEyebrow: ' Офіційний iOS-додаток екосистеми',
       calloutTitle: 'EV Charging Cost Calculator для iOS',
       calloutSub: 'Car & Home Charge Log vs Gas: усі 5 EV-калькуляторів та перші 3 записи журналу безкоштовно без бар’єрів, плюс разовий $9.99 Lifetime Pro для SOH PDF-сертифікатів і мульти-EV гаража.',
@@ -671,6 +715,28 @@ const LOCALES = {
       navGear: 'EV-Zubehör',
       navFaq: 'FAQ',
       navApp: ' iOS App',
+      promoLifetimePill: '💎 Lifetime $9.99 — Kein Abo',
+      promoLifetimeText: 'Alle 5 iOS EV-Rechner + 3 Ladebuch-Einträge KOSTENLOS • Einmal-Pro',
+      promoLifetimeCta: ' Kostenlose iOS App ↗',
+      btnWinterPreset: '❄️ Winter-Preset (-7°C)',
+      btnWinterPresetActive: '❄️ Winter -7°C aktiv',
+      badgeLifetime: '💎 Lifetime $9.99 — Kein Abo',
+      winterEyebrow: '❄️ Kälte-Modus aktiv • 20°F (-7°C)',
+      winterTitle: 'Winter-Verbrauch EV (24,0 kWh/100 km) & Ladevorgang 15% → 85%',
+      winterReset: '↺ Zurücksetzen',
+      winterDesc: 'Frost (-7°C) senkt die Reichweite um ~25–30 % (Heizung + Zellwiderstand) und belastet die 12V-Batterie stark. Zwei bewährte Winter-Lösungen:',
+      winterNocoTitle: '🪫 NOCO Boost Plus GB40 (1000A)',
+      winterNocoSub: 'Funkengeschützte 12V-Starthilfe bei Frost — selbst wenn der Hauptakku noch 80 % hat.',
+      winterNocoCta: 'NOCO Boost GB40 auf Amazon ansehen ↗',
+      winterL2Title: '🔌 Lectron Level 2 (240V, 32A/40A)',
+      winterL2Sub: '6–8x schnelleres Nachtladen & Vorklimatisierung an der Wallbox ohne Reichweitenverlust.',
+      winterL2Cta: 'Lectron L2 auf Amazon prüfen ↗',
+      winterScrollGear: 'Beide im EV Gear Hub vergleichen ↓',
+      winterDisclosure: 'Affiliate Disclosure: As an Amazon Associate I earn from qualifying purchases.',
+      winterTriggerTitle: '❄️ Winter-Check bei -7°C (20°F)',
+      winterTriggerDesc: 'Kälte verlangsamt das Laden und entlädt die 12V-Batterie. NOCO Boost GB40 für den Notfall einpacken und per Lectron Level 2 über Nacht laden.',
+      winterTriggerCta: 'NOCO GB40 & Lectron L2 anzeigen ↓',
+      winterTriggerDirect: 'NOCO Boost GB40 auf Amazon ↗',
       topEyebrow: ' Offizielle iOS Companion-App',
       calloutTitle: 'EV Charging Cost Calculator für iOS',
       calloutSub: 'E-Auto Ladekosten Rechner: Alle 5 EV-Rechner + 3 Ladebuch-Einträge kostenlos ohne Anmeldung sowie $9.99 Lifetime Pro für SOH-PDF-Zertifikate & Multi-EV-Garage.',
@@ -756,6 +822,7 @@ const state = {
   fuelType: 'gasoline',
   gasConsumption: 28,
   gasPrice: 4.06,
+  winterMode: false,
   lastSummaryText: '',
 };
 
@@ -1022,6 +1089,26 @@ function setLanguage(langCode, updateUrl = true) {
   setText('nav-faq', u.navFaq);
   setText('nav-app', u.navApp);
 
+  setText('promo-lifetime-pill', u.promoLifetimePill);
+  setText('promo-lifetime-text', u.promoLifetimeText);
+  setText('promo-lifetime-cta', u.promoLifetimeCta);
+  setText('top-badge-lifetime', u.badgeLifetime);
+  setText('bottom-badge-lifetime', u.badgeLifetime);
+  setText('btn-winter-preset', state.winterMode ? u.btnWinterPresetActive : u.btnWinterPreset);
+
+  setText('winter-eyebrow', u.winterEyebrow);
+  setText('winter-title', u.winterTitle);
+  setText('btn-winter-reset', u.winterReset);
+  setText('winter-desc', u.winterDesc);
+  setText('winter-noco-title', u.winterNocoTitle);
+  setText('winter-noco-sub', u.winterNocoSub);
+  setText('winter-noco-cta', u.winterNocoCta);
+  setText('winter-l2-title', u.winterL2Title);
+  setText('winter-l2-sub', u.winterL2Sub);
+  setText('winter-l2-cta', u.winterL2Cta);
+  setText('winter-scroll-gear', u.winterScrollGear);
+  setText('winter-disclosure-note', u.winterDisclosure);
+
   setText('top-eyebrow', u.topEyebrow);
   setText('top-callout-title', u.calloutTitle);
   setHtml('top-callout-sub', `<em>${u.calloutSub}</em>`);
@@ -1078,6 +1165,9 @@ function setLanguage(langCode, updateUrl = true) {
   setText('faq-header-sub', u.faqHeaderSub);
   renderFaqCards();
   renderGearCatalog();
+  if (state.winterMode) {
+    highlightGearCards(['noco', 'l2'], false);
+  }
   recalculateAll();
 }
 
@@ -1308,6 +1398,12 @@ function recalculateAll() {
   const moHomeStr = formatMoneyInt(monthlyHomeCost);
   const moGasStr = formatMoneyInt(monthlyGasCost);
 
+  const shareParams = [];
+  if (state.lang !== 'en') shareParams.push(`lang=${state.lang}`);
+  if (state.winterMode) shareParams.push('preset=winter20F');
+  const shareUrl = shareParams.length > 0 ? `${SITE_URL}/?${shareParams.join('&')}` : SITE_URL;
+  const winterPrefix = state.winterMode ? '❄️ 20°F (-7°C) • ' : '';
+
   if (state.lang === 'uk') {
     setHtml(
       'savings-headline',
@@ -1318,7 +1414,7 @@ function recalculateAll() {
       `Та ще ${dcSavStr}/рік економії порівняно з публічними DC-станціями (${moHomeStr}/міс вдома проти ${moGasStr}/міс на пальне)`
     );
     state.lastSummaryText =
-      `⚡ Моя математика зарядки EV: Додавання ${Math.round(packEnergyKwh)} кВт·год (${state.currentSoc}%→${state.targetSoc}%) коштує лише ${formatMoney(sessionHomeCost)} вдома (${formatMoney(state.homeRate)}/кВт·год) проти ${formatMoney(sessionDcCost)} на DC Fast та ${formatMoney(sessionGasCost)} (${activeFuel.cardLabel}). Річна економія вдома: ${annualStr}/рік! Розраховано в EV Charging Cost Calculator: ${SITE_URL}/?lang=uk`;
+      `⚡ ${winterPrefix}Моя математика зарядки EV: Додавання ${Math.round(packEnergyKwh)} кВт·год (${state.currentSoc}%→${state.targetSoc}%) коштує лише ${formatMoney(sessionHomeCost)} вдома (${formatMoney(state.homeRate)}/кВт·год) проти ${formatMoney(sessionDcCost)} на DC Fast та ${formatMoney(sessionGasCost)} (${activeFuel.cardLabel}). Річна економія вдома: ${annualStr}/рік! Розраховано в EV Charging Cost Calculator: ${shareUrl}`;
   } else if (state.lang === 'de') {
     setHtml(
       'savings-headline',
@@ -1329,7 +1425,7 @@ function recalculateAll() {
       `Plus ${dcSavStr}/Jahr Ersparnis zu Hause gegenüber öffentlichen DC-Schnellladern (${moHomeStr}/Monat Strom vs. ${moGasStr}/Monat ${activeFuel.vsLabel})`
     );
     state.lastSummaryText =
-      `⚡ Meine E-Auto-Laderechnung: ${Math.round(packEnergyKwh)} kWh nachladen (${state.currentSoc}%→${state.targetSoc}%) kostet zu Hause nur ${formatMoney(sessionHomeCost)} (${formatMoney(state.homeRate)}/kWh) vs. ${formatMoney(sessionDcCost)} am DC-Schnelllader vs. ${formatMoney(sessionGasCost)} (${activeFuel.vsLabel}). Jährliche Ersparnis: ${annualStr}/Jahr! Berechnet mit EV Charging Cost Calculator: ${SITE_URL}/?lang=de`;
+      `⚡ ${winterPrefix}Meine E-Auto-Laderechnung: ${Math.round(packEnergyKwh)} kWh nachladen (${state.currentSoc}%→${state.targetSoc}%) kostet zu Hause nur ${formatMoney(sessionHomeCost)} (${formatMoney(state.homeRate)}/kWh) vs. ${formatMoney(sessionDcCost)} am DC-Schnelllader vs. ${formatMoney(sessionGasCost)} (${activeFuel.vsLabel}). Jährliche Ersparnis: ${annualStr}/Jahr! Berechnet mit EV Charging Cost Calculator: ${shareUrl}`;
   } else {
     setHtml(
       'savings-headline',
@@ -1340,7 +1436,7 @@ function recalculateAll() {
       `Plus you save ${dcSavStr}/yr charging at home vs. public DC Fast stations (${moHomeStr}/mo home vs. ${moGasStr}/mo ${activeFuel.vsLabel})`
     );
     state.lastSummaryText =
-      `⚡ My EV Charging Math: Adding ${Math.round(packEnergyKwh)} kWh (${state.currentSoc}%→${state.targetSoc}%) costs just ${formatMoney(sessionHomeCost)} at home (${formatMoney(state.homeRate)}/kWh) vs ${formatMoney(sessionDcCost)} at DC Fast vs ${formatMoney(sessionGasCost)} on ${activeFuel.vsLabel}. Annual home charging savings: ${annualStr}/yr! Calculated via EV Charging Cost Calculator: ${SITE_URL}`;
+      `⚡ ${winterPrefix}My EV Charging Math: Adding ${Math.round(packEnergyKwh)} kWh (${state.currentSoc}%→${state.targetSoc}%) costs just ${formatMoney(sessionHomeCost)} at home (${formatMoney(state.homeRate)}/kWh) vs ${formatMoney(sessionDcCost)} at DC Fast vs ${formatMoney(sessionGasCost)} on ${activeFuel.vsLabel}. Annual home charging savings: ${annualStr}/yr! Calculated via EV Charging Cost Calculator: ${shareUrl}`;
   }
 
   // Update Dynamic Contextual Affiliate Trigger
@@ -1359,8 +1455,24 @@ function updateContextualTrigger(chargingHours, l2ComparisonHours) {
 
   if (!card || !titleEl || !descEl || !ctaEl) return;
 
-  card.classList.remove('mode-l1', 'mode-dcfc', 'mode-l2');
+  card.classList.remove('mode-l1', 'mode-dcfc', 'mode-l2', 'mode-winter');
   const lang = state.lang;
+  const loc = LOCALES[lang] || LOCALES.en;
+
+  if (state.winterMode && state.chargerId !== 'dcfc') {
+    card.classList.add('mode-winter');
+    ctaEl.setAttribute('href', '#gear');
+    ctaEl.dataset.highlightTarget = 'noco,l2';
+    titleEl.textContent = loc.ui.winterTriggerTitle;
+    descEl.textContent = loc.ui.winterTriggerDesc;
+    ctaEl.textContent = loc.ui.winterTriggerCta;
+    if (directAmazonEl) {
+      const nocoItem = GEAR_CATALOG.find((item) => item.id === 'noco') || GEAR_CATALOG[4];
+      directAmazonEl.href = nocoItem.primaryUrl;
+      directAmazonEl.textContent = loc.ui.winterTriggerDirect;
+    }
+    return;
+  }
 
   if (state.chargerId === 'l1' || chargingHours > 10) {
     const roundedHours = Math.max(10, Math.round(chargingHours));
@@ -1506,24 +1618,126 @@ function renderGearCatalog() {
 }
 
 /**
- * Highlights a specific gear card (l2, obd2, nacs, anker, noco, viofo, ios_app) and scrolls it into focus.
+ * Highlights one or multiple gear cards (l2, obd2, nacs, anker, noco, viofo, ios_app) and optionally scrolls to the first match.
  */
-function highlightGearCard(gearId, shouldScroll = true) {
-  const normalized = (gearId || '').toLowerCase().trim();
-  if (!normalized) return;
+function highlightGearCards(gearIds, shouldScroll = true) {
+  const normalizedIds = (Array.isArray(gearIds) ? gearIds : [gearIds])
+    .map((id) => (id || '').toLowerCase().trim())
+    .filter(Boolean);
+  if (normalizedIds.length === 0) return;
 
   const allCards = document.querySelectorAll('.gear-card');
   allCards.forEach((card) => card.classList.remove('highlighted'));
 
-  const targetCard = document.getElementById(`gear-card-${normalized}`);
-  if (targetCard) {
-    targetCard.classList.add('highlighted');
-    if (shouldScroll) {
-      setTimeout(() => {
-        targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }, 80);
+  let firstTarget = null;
+  normalizedIds.forEach((id) => {
+    const targetCard = document.getElementById(`gear-card-${id}`);
+    if (targetCard) {
+      targetCard.classList.add('highlighted');
+      if (!firstTarget) firstTarget = targetCard;
+    }
+  });
+
+  if (firstTarget && shouldScroll) {
+    setTimeout(() => {
+      firstTarget.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 80);
+  }
+}
+
+/**
+ * Backwards-compatible helper supporting single IDs or comma-separated lists (e.g., "noco,l2").
+ */
+function highlightGearCard(gearId, shouldScroll = true) {
+  const parts = String(gearId || '')
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
+  highlightGearCards(parts, shouldScroll);
+}
+
+/**
+ * Enables or disables the 20°F (-7°C) winter preset (?preset=winter20F) with NOCO GB40 + Lectron L2 focus.
+ */
+function applyWinterPreset(enable, updateUrl = true, resetToDefaultPreset = true) {
+  const loc = LOCALES[state.lang] || LOCALES.en;
+  const winterBanner = document.getElementById('winter-preset-banner');
+  const winterToggleBtn = document.getElementById('btn-winter-preset');
+  const batInput = document.getElementById('input-battery');
+  const effInput = document.getElementById('input-efficiency');
+  const currentSocInput = document.getElementById('input-current-soc');
+  const targetSocInput = document.getElementById('input-target-soc');
+
+  if (enable) {
+    state.winterMode = true;
+    state.presetId = 'custom';
+    state.batteryKwh = 75;
+    state.efficiencyMiPerKwh = 2.6;
+    state.efficiencyKwhPer100Km = 24.0;
+    state.currentSoc = 15;
+    state.targetSoc = 85;
+    activateCustomPresetChip();
+
+    if (batInput) batInput.value = state.batteryKwh;
+    if (effInput) effInput.value = loc.isMetric ? state.efficiencyKwhPer100Km : state.efficiencyMiPerKwh;
+    if (currentSocInput) currentSocInput.value = state.currentSoc;
+    if (targetSocInput) targetSocInput.value = state.targetSoc;
+
+    if (winterBanner) winterBanner.classList.add('visible');
+    if (winterToggleBtn) {
+      winterToggleBtn.classList.add('active');
+      winterToggleBtn.setAttribute('aria-pressed', 'true');
+      winterToggleBtn.textContent = loc.ui.btnWinterPresetActive;
+    }
+
+    highlightGearCards(['noco', 'l2'], false);
+
+    if (updateUrl && typeof window !== 'undefined' && window.history && window.history.replaceState) {
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set('preset', 'winter20F');
+        window.history.replaceState({}, '', url.toString());
+      } catch (_) {}
+    }
+  } else {
+    state.winterMode = false;
+    if (winterBanner) winterBanner.classList.remove('visible');
+    if (winterToggleBtn) {
+      winterToggleBtn.classList.remove('active');
+      winterToggleBtn.setAttribute('aria-pressed', 'false');
+      winterToggleBtn.textContent = loc.ui.btnWinterPreset;
+    }
+
+    document.querySelectorAll('.gear-card').forEach((card) => card.classList.remove('highlighted'));
+
+    if (resetToDefaultPreset) {
+      const defPreset = EV_PRESETS.tesla_my_m3;
+      state.presetId = 'tesla_my_m3';
+      state.batteryKwh = defPreset.batteryKwh;
+      state.efficiencyMiPerKwh = defPreset.efficiencyMiPerKwh;
+      state.efficiencyKwhPer100Km = defPreset.efficiencyKwhPer100Km;
+      state.currentSoc = 20;
+      state.targetSoc = 80;
+
+      document.querySelectorAll('.preset-chip').forEach((b) =>
+        b.classList.toggle('active', b.dataset.preset === 'tesla_my_m3')
+      );
+      if (batInput) batInput.value = state.batteryKwh;
+      if (effInput) effInput.value = loc.isMetric ? state.efficiencyKwhPer100Km : state.efficiencyMiPerKwh;
+      if (currentSocInput) currentSocInput.value = state.currentSoc;
+      if (targetSocInput) targetSocInput.value = state.targetSoc;
+    }
+
+    if (updateUrl && typeof window !== 'undefined' && window.history && window.history.replaceState) {
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.delete('preset');
+        window.history.replaceState({}, '', url.toString());
+      } catch (_) {}
     }
   }
+
+  recalculateAll();
 }
 
 /**
@@ -1597,6 +1811,7 @@ function renderSharedTeaserBanner(ev100, ice100, cur, lang) {
 function handleDeepLinksOnLoad() {
   const params = new URLSearchParams(window.location.search);
   const langParam = (params.get('lang') || '').toLowerCase().trim();
+  const presetParam = (params.get('preset') || '').toLowerCase().trim();
   const highlightParam = params.get('highlight');
   const ev100Param = params.get('ev100');
   const ice100Param = params.get('ice100');
@@ -1619,6 +1834,10 @@ function handleDeepLinksOnLoad() {
 
   setLanguage(initialLang, false);
 
+  if (presetParam === 'winter20f' || presetParam === 'winter') {
+    applyWinterPreset(true, false);
+  }
+
   if (ev100Param && ice100Param) {
     renderSharedTeaserBanner(ev100Param, ice100Param, curParam, initialLang);
   }
@@ -1626,11 +1845,15 @@ function handleDeepLinksOnLoad() {
   if (highlightParam) {
     highlightGearCard(highlightParam, true);
   } else if (hash === '#gear') {
-    const gearSection = document.getElementById('gear');
-    if (gearSection) {
-      setTimeout(() => {
-        gearSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }, 60);
+    if (state.winterMode) {
+      highlightGearCards(['noco', 'l2'], true);
+    } else {
+      const gearSection = document.getElementById('gear');
+      if (gearSection) {
+        setTimeout(() => {
+          gearSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 60);
+      }
     }
   }
 }
@@ -1744,6 +1967,9 @@ function initCalculatorEvents() {
       presetButtons.forEach((b) => b.classList.toggle('active', b === btn));
 
       if (presetKey !== 'custom') {
+        if (state.winterMode) {
+          applyWinterPreset(false, true, false);
+        }
         state.batteryKwh = preset.batteryKwh;
         state.efficiencyMiPerKwh = preset.efficiencyMiPerKwh;
         state.efficiencyKwhPer100Km = preset.efficiencyKwhPer100Km;
@@ -1891,7 +2117,7 @@ function initCalculatorEvents() {
     copyBtn.addEventListener('click', copySavingsSummary);
   }
 
-  // 7. Contextual Trigger CTA Button -> Highlight Gear Card
+  // 7. Contextual Trigger CTA Button -> Highlight Gear Card(s)
   const triggerCta = document.getElementById('pain-trigger-cta');
   if (triggerCta) {
     triggerCta.addEventListener('click', (e) => {
@@ -1900,6 +2126,29 @@ function initCalculatorEvents() {
         e.preventDefault();
         highlightGearCard(targetId, true);
       }
+    });
+  }
+
+  // 8. Winter 20°F Preset Toggle, Reset & Gear Comparison Scroll
+  const winterToggleBtn = document.getElementById('btn-winter-preset');
+  if (winterToggleBtn) {
+    winterToggleBtn.addEventListener('click', () => {
+      applyWinterPreset(!state.winterMode, true);
+    });
+  }
+
+  const winterResetBtn = document.getElementById('btn-winter-reset');
+  if (winterResetBtn) {
+    winterResetBtn.addEventListener('click', () => {
+      applyWinterPreset(false, true);
+    });
+  }
+
+  const winterScrollGear = document.getElementById('winter-scroll-gear');
+  if (winterScrollGear) {
+    winterScrollGear.addEventListener('click', (e) => {
+      e.preventDefault();
+      highlightGearCards(['noco', 'l2'], true);
     });
   }
 }

@@ -218,6 +218,289 @@ body {
 }
 
 /* ==========================================================================
+   Compact Above-the-Fold Lifetime Promo Strip & Winter Preset Banner
+   ========================================================================== */
+
+.lifetime-promo-bar {
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.16) 0%, rgba(0, 216, 246, 0.14) 55%, rgba(16, 185, 129, 0.14) 100%);
+  border-bottom: 1px solid rgba(16, 185, 129, 0.34);
+  padding: 8px 0;
+}
+
+.lifetime-promo-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.lifetime-promo-copy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.lifetime-promo-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--emerald);
+  color: #051811;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 0 14px rgba(16, 185, 129, 0.28);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.lifetime-promo-pill:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.lifetime-promo-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.lifetime-promo-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.winter-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(0, 216, 246, 0.12);
+  border: 1px solid rgba(0, 216, 246, 0.42);
+  color: var(--cyan);
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.16s ease;
+}
+
+.winter-toggle-btn:hover {
+  background: rgba(0, 216, 246, 0.24);
+}
+
+.winter-toggle-btn.active {
+  background: var(--cyan);
+  color: #061318;
+  box-shadow: 0 0 14px rgba(0, 216, 246, 0.4);
+}
+
+.lifetime-promo-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 5px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.lifetime-promo-cta:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.trust-badge.lifetime-badge {
+  background: rgba(16, 185, 129, 0.18);
+  border-color: var(--emerald);
+  color: #A7F3D0;
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+.winter-preset-banner {
+  display: none;
+  background: linear-gradient(135deg, rgba(0, 216, 246, 0.14) 0%, rgba(16, 36, 44, 0.96) 55%, rgba(16, 185, 129, 0.12) 100%);
+  border: 1.5px solid rgba(0, 216, 246, 0.48);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), 0 0 24px rgba(0, 216, 246, 0.12);
+}
+
+.winter-preset-banner.visible {
+  display: block;
+}
+
+.winter-preset-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.winter-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 3px;
+}
+
+.winter-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.winter-reset-btn {
+  background: rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.winter-reset-btn:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.winter-desc {
+  margin: 0 0 14px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.winter-gear-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 720px) {
+  .winter-gear-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.winter-gear-item {
+  background: rgba(12, 22, 28, 0.86);
+  border: 1px solid rgba(0, 216, 246, 0.25);
+  border-radius: var(--radius-md);
+  padding: 13px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.winter-gear-name {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.winter-gear-sub {
+  margin: 0;
+  font-size: 0.79rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.winter-gear-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-decoration: none;
+  background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+  color: #110B01;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.winter-gear-cta.emerald {
+  background: linear-gradient(135deg, var(--emerald) 0%, #059669 100%);
+  color: #051811;
+}
+
+.winter-gear-cta:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.07);
+}
+
+.winter-preset-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.76rem;
+}
+
+.winter-scroll-link {
+  color: var(--cyan);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.winter-scroll-link:hover {
+  text-decoration: underline;
+}
+
+.winter-disclosure-note {
+  color: var(--text-subtle);
+  font-style: italic;
+}
+
+@media (max-width: 680px) {
+  .lifetime-promo-bar {
+    padding: 8px 0;
+  }
+  .lifetime-promo-text {
+    font-size: 0.75rem;
+  }
+  .lifetime-promo-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* ==========================================================================
    Header & App Store Callout Banner
    ========================================================================== */
 
@@ -957,6 +1240,11 @@ input[type="range"]::-moz-range-thumb {
   border-color: var(--cyan);
 }
 
+.pain-trigger-card.mode-winter {
+  background: linear-gradient(135deg, rgba(0, 216, 246, 0.18) 0%, rgba(16, 185, 129, 0.12) 55%, rgba(26, 43, 52, 0.96) 100%);
+  border-color: var(--cyan);
+}
+
 .pain-trigger-title {
   margin: 0 0 6px;
   font-size: 0.96rem;
@@ -999,6 +1287,11 @@ input[type="range"]::-moz-range-thumb {
 .pain-trigger-card.mode-l2 .pain-trigger-cta {
   background: var(--emerald);
   color: #051811;
+}
+
+.pain-trigger-card.mode-winter .pain-trigger-cta {
+  background: var(--cyan);
+  color: #061318;
 }
 
 .pain-trigger-cta:hover {

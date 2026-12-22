@@ -151,6 +151,20 @@
     </div>
   </nav>
 
+  <!-- Compact Above-the-Fold Lifetime Pricing & Winter 20°F Preset Strip -->
+  <div class="lifetime-promo-bar" id="lifetime-promo-bar" role="region" aria-label="Lifetime $9.99 No Subscription and Winter Preset">
+    <div class="container lifetime-promo-inner">
+      <div class="lifetime-promo-copy">
+        <a href="https://apps.apple.com/us/app/ev-savings-charging-log/id6811996427" target="_blank" rel="noopener noreferrer" class="lifetime-promo-pill" id="promo-lifetime-pill">💎 Lifetime $9.99 — No Subscription</a>
+        <span class="lifetime-promo-text" id="promo-lifetime-text">All 5 iOS EV calculators + 3 Logbook entries FREE • Optional one-time Pro</span>
+      </div>
+      <div class="lifetime-promo-actions">
+        <button type="button" class="winter-toggle-btn" id="btn-winter-preset" aria-pressed="false">❄️ 20°F Winter Preset</button>
+        <a href="https://apps.apple.com/us/app/ev-savings-charging-log/id6811996427" target="_blank" rel="noopener noreferrer" class="lifetime-promo-cta" id="promo-lifetime-cta"> Free iOS App ↗</a>
+      </div>
+    </div>
+  </div>
+
   <!-- Hero & Top App Store Callout -->
   <header class="hero-section">
     <div class="container">
@@ -169,6 +183,7 @@
             <em>Car &amp; Home Charge Log vs Gas: All 5 EV calculators + 3 Charge Logbook entries free with zero sign-up barriers, plus $9.99 Lifetime Pro for SOH PDF Certificates &amp; multi-EV garage.</em>
           </p>
           <div class="trust-badges">
+            <span class="trust-badge lifetime-badge" id="top-badge-lifetime">💎 Lifetime $9.99 — No Subscription</span>
             <span class="trust-badge" id="top-badge-1">🔒 100% Offline-First</span>
             <span class="trust-badge" id="top-badge-2">🚫 No Account Required</span>
             <span class="trust-badge" id="top-badge-3">⚡ Built for US &amp; EU EV Drivers</span>
@@ -196,6 +211,41 @@
 
   <!-- Interactive Web Calculator Section (#calculator) -->
   <main id="calculator" class="container">
+
+    <!-- Conditional Winter 20°F Cold-Snap Preset Banner (?preset=winter20F) -->
+    <section class="winter-preset-banner" id="winter-preset-banner" aria-label="Winter 20°F EV Preset and Essential Gear">
+      <div class="winter-preset-header">
+        <div>
+          <div class="winter-eyebrow" id="winter-eyebrow">❄️ Cold-Snap Mode Active • 20°F (-7°C)</div>
+          <h2 class="winter-title" id="winter-title">Winter EV Efficiency (2.6 mi/kWh) &amp; 15% → 85% Charging Session</h2>
+        </div>
+        <button type="button" class="winter-reset-btn" id="btn-winter-reset">↺ Reset to Default</button>
+      </div>
+      <p class="winter-desc" id="winter-desc">
+        Sub-freezing temps cut EV range ~25–30% (HVAC heat + cold battery resistance) and trigger unexpected 12V accessory battery lockouts. Two tested fixes matter most in winter:
+      </p>
+      <div class="winter-gear-grid">
+        <div class="winter-gear-item">
+          <div>
+            <div class="winter-gear-name" id="winter-noco-title">🪫 NOCO Boost Plus GB40 (1000A)</div>
+            <p class="winter-gear-sub" id="winter-noco-sub">Spark-proof 12V rescue when frost kills your auxiliary battery — even at 80% main pack.</p>
+          </div>
+          <a href="https://www.amazon.com/dp/B015TKUPIC?tag=evsavings-20" target="_blank" rel="noopener noreferrer sponsored" class="winter-gear-cta" id="winter-noco-cta">View NOCO Boost GB40 on Amazon ↗</a>
+        </div>
+        <div class="winter-gear-item">
+          <div>
+            <div class="winter-gear-name" id="winter-l2-title">🔌 Lectron Level 2 (240V, 32A/40A)</div>
+            <p class="winter-gear-sub" id="winter-l2-sub">6–8x faster overnight charging &amp; cabin preheating from the wall without draining battery range.</p>
+          </div>
+          <a href="https://www.amazon.com/dp/B0BXP2JB64?tag=evsavings-20" target="_blank" rel="noopener noreferrer sponsored" class="winter-gear-cta emerald" id="winter-l2-cta">Check Lectron L2 on Amazon ↗</a>
+        </div>
+      </div>
+      <div class="winter-preset-footer">
+        <a href="#gear" class="winter-scroll-link" id="winter-scroll-gear">Compare both in Tested EV Gear Hub ↓</a>
+        <span class="winter-disclosure-note" id="winter-disclosure-note">Affiliate Disclosure: As an Amazon Associate I earn from qualifying purchases.</span>
+      </div>
+    </section>
+
     <div class="calc-grid">
 
       <!-- LEFT COLUMN: Vehicle Presets & Interactive Sliders -->
@@ -496,6 +546,7 @@
           <em>Car &amp; Home Charge Log vs Gas: All 5 EV calculators + 3 Charge Logbook entries free with zero sign-up barriers, plus $9.99 Lifetime Pro for SOH PDF Certificates &amp; multi-EV garage.</em>
         </p>
         <div class="trust-badges">
+          <span class="trust-badge lifetime-badge" id="bottom-badge-lifetime">💎 Lifetime $9.99 — No Subscription</span>
           <span class="trust-badge" id="bottom-badge-1">🔒 100% Offline-First</span>
           <span class="trust-badge" id="bottom-badge-2">🚫 No Account Required</span>
           <span class="trust-badge" id="bottom-badge-3">⚡ Built for US &amp; EU EV Drivers</span>
